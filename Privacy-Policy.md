@@ -226,13 +226,8 @@ Terms](https://www.google.com/policies/privacy/partners/).
 
 ## Where we store your information
 
-Your personal data is stored in the United Kingdom and the European
-Union.
-
--   Data collected by PHI-base is stored at Rothamsted Research, UK.
--   Data collected by PHI-Canto is stored at data centres owned by
-    Hetzner Online GmbH. At the time of writing, these centres are based
-    in Nuremberg, Germany; Falkenstein, Germany; and Helsinki, Finland.
+Personal data collected by PHI-base and PHI-Canto is stored at Rothamsted
+Research in the United Kingdom.
 
 ## Your data protection rights
 
@@ -307,5 +302,6 @@ Board](https://edpb.europa.eu/about-edpb/board/members_en) website.
 ## Updates to this privacy policy
 
 PHI-base may change this privacy policy from time to time. Any changes
-to this privacy policy will be placed on this web page. This privacy
-policy was last updated on 3 June 2020.
+to this privacy policy will be placed on this web page.
+
+This privacy policy was last updated on 12 July 2023.
