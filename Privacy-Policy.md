@@ -235,7 +235,7 @@ Every user of PHI-base has the data protection rights described below.
 If you wish to make a request related to your rights, you can contact us
 at <contact@phi-base.org>, or by any of the other contact details
 described below. Once we receive your request, we will respond to you
-within one month.
+within 30 days.
 
 ### Right of access
 
