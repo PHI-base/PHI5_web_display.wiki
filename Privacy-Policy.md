@@ -47,7 +47,7 @@ personal information from you:
 
 -   your full name,
 -   your email address, and
--   (optionally) your ORCID iD.
+-   (optionally) your ORCID ID.
 
 #### How and where the information is collected
 
@@ -130,7 +130,7 @@ PHI-base team.
 #### How long we keep your information
 
 We will store your personal information (full name, email address, and
-ORCID iD) for as long as you consent to be linked with a publication.
+ORCID ID) for as long as you consent to be linked with a publication.
 Note that you first provide your consent when starting a curation
 session in PHI-Canto.
 
