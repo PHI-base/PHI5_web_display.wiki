@@ -64,6 +64,13 @@ release notes for each data release to which you contributed, but may
 be shown elsewhere on the website, such as on the gene pages (where
 the annotations that you contributed will be shown).
 
+If your curation is approved by the PHI-base team, your full name
+and ORCID ID (if provided) will be shown on the Zenodo website
+(https://zenodo.org/) as part of the release notes for the PHI-base
+dataset that we publish to Zenodo. Again, this is done to credit
+you for your contributions. Your email address is never shared with
+Zenodo.
+
 We may use your email address to contact you about your curation
 session. For example: we may contact you with a reminder about starting
 or resuming your curation session, or we may ask questions about the
@@ -101,6 +108,11 @@ We need this personal information in order to:
 Once your curation session has been submitted to PHI-base, your full
 name will be visible on the PHI-base website, so your full name may be
 shared with anyone who visits the website.
+
+Once the PHI-base dataset containing your contributions is uploaded
+to Zenodo, your full name and ORCID ID will be shown on the Zenodo
+website (on the page containing the data record for PHI-base) and
+will be visible to anyone who views or downloads the dataset.
 
 We do not share your email address with other organizations or people
 outside of PHI-base. We store email addresses only for internal use by
