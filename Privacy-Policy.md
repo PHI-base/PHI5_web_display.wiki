@@ -112,12 +112,13 @@ shared with anyone who visits the website.
 Once the PHI-base dataset containing your contributions is uploaded
 to Zenodo, your full name and ORCID ID will be shown on the Zenodo
 website (on the page containing the data record for PHI-base) and
-will be visible to anyone who views or downloads the dataset.
+will be visible to anyone who views or downloads the dataset. Your
+name is not included in the raw data that we allow users to download.
 
 We do not share your email address with other organizations or people
 outside of PHI-base. We store email addresses only for internal use by
-PHI-base and PHI-Canto. Your name and email address are not included in
-the version of the PHI-base database that we allow users to download.
+PHI-base and PHI-Canto. Your email address is not included in the 
+PHI-base dataset that we allow users to download.
 
 We may include an anonymous categorical identifier about the curator
 when sharing data from PHI-base with other organizations. This
