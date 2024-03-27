@@ -58,8 +58,11 @@ PHI-Canto website before starting a curation session.
 
 Once your curation session is submitted to PHI-base, you will be listed
 as the curator of the publication, meaning your full name will be
-displayed on the PHI-base website (usually, but not necessarily, on the
-page corresponding to the publication you curated).
+displayed on the PHI-base website in order to provide credit for your
+contributions to PHI-base. Your name will normally be displayed in the
+release notes for each data release to which you contributed, but may
+be shown elsewhere on the website, such as on the gene pages (where
+the annotations that you contributed will be shown).
 
 We may use your email address to contact you about your curation
 session. For example: we may contact you with a reminder about starting
