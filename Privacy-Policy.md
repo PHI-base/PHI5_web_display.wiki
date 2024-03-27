@@ -320,4 +320,4 @@ Board](https://edpb.europa.eu/about-edpb/board/members_en) website.
 PHI-base may change this privacy policy from time to time. Any changes
 to this privacy policy will be placed on this web page.
 
-This privacy policy was last updated on 12 July 2023.
+This privacy policy was last updated on 27 March 2024.
