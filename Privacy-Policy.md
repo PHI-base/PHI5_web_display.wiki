@@ -16,6 +16,9 @@ we collect from you when you use our services.
 
 [Where we store your information](#where-we-store-your-information)
 
+-   [Rothamsted Research](#rothamsted-research)
+-   [Zenodo](#zenodo)
+
 [Your data protection rights](#your-data-protection-rights)
 
 [Contact details](#contact-details)
