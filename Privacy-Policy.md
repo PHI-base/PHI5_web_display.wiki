@@ -242,8 +242,22 @@ Terms](https://www.google.com/policies/privacy/partners/).
 
 ## Where we store your information
 
+### Rothamsted Research
+
 Personal data collected by PHI-base and PHI-Canto is stored at Rothamsted
-Research in the United Kingdom.
+Research, in Harpenden, Hertfordshire, United Kingdom.
+
+### Zenodo
+
+PHI-base datasets that are uploaded to Zenodo are stored in data centres
+at CERN (European Organization for Nuclear Research) in Geneva,
+Switzerland.
+
+CERN is exempt from European data protection legislation due to its 
+status as a Intergovernmental Organization (IGO). Instead, its 
+processing of personal data is governed by [Operational Circular 11 (OC11)](https://privacy.web.cern.ch/cerns-legal-framework).
+Note that your [data protection rights](#your-data-protection-rights)
+still apply to the data after it is transferred.
 
 ## Your data protection rights
 
